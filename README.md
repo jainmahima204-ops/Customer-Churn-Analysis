@@ -5,7 +5,7 @@ This project analyzes customer churn using Microsoft Power BI. It focuses on cus
 
 Dashboard Preview
 
-![Customer Churn Analysis Dashboard](Screenshots/Customer_Churn_Dashboard.png)
+![Customer Churn Dashboard](./customer_churn_dashboard.png)
 
 Key Performance Indicators (KPIs)
 Total Customers: 7K
